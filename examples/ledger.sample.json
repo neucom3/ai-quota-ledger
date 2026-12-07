@@ -1,0 +1,1 @@
+[{"amount":"$20/mo","cycle_months":1,"kind":"subscription","name":"Example AI Pro","next_on":"2027-01-15","note":"","warn_days":7},{"amount":"$50","kind":"credit","name":"Sample API credits","next_on":"2026-12-20","note":"use it or lose it","warn_days":7},{"amount":"free tier","kind":"quota","name":"Demo free quota","next_on":"2026-12-31","note":"","warn_days":3}]

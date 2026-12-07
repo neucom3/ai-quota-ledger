@@ -1,0 +1,4 @@
+ledger.json
+__pycache__/
+*.log
+STATUS.md
